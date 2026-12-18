@@ -1,0 +1,30 @@
+# va/Makefile: compiler and Flex/Bison generated outputs
+/va/*.o
+/va/*.d
+/va/va
+/va/parser.tab.cpp
+/va/parser.tab.hpp
+/va/lex.yy.cpp
+/va/va_scanner.cpp
+/va/va_parser.cpp
+/va/va_parser.hpp
+/va/location.hh
+/va/position.hh
+/va/stack.hh
+
+# mtfa_libraries/Makefile outputs
+/mtfa_libraries/*.o
+/mtfa_libraries/*.d
+/mtfa_libraries/libmtfa.a
+/mtfa_libraries/check
+
+# guile-development/Makefile outputs
+/guile-development/*.o
+/guile-development/*.so
+
+# mtfa_scm/mtfa/Makefile: compiled Guile bytecode only in its source directory
+/mtfa_scm/mtfa/*.go
+
+# Local editor/OS residue
+.DS_Store
+*~
